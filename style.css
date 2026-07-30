@@ -1,0 +1,42 @@
+#header{
+    height: 55px;
+    margin-bottom: 10px;
+}
+
+#product-container{
+    height: 80%;
+    /* background-color: bisque; */
+}
+#product-card{
+    height: 500px;
+    /* background-color: aqua; */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    /* justify-content: center; */
+    /* padding: 15px; */
+    align-items: center;
+    /* flex-direction: column; */
+
+}
+#productlist{
+    /* height: 400px; */
+    width: 370px;
+    padding: 18px;
+    border: 1px solid rgb(214, 208, 208);
+    /* background-color: blue; */
+    border-radius: 10px;
+
+}
+img{
+    height: 300px;
+}
+#rating{
+    display: flex;
+    gap: 5px;
+}
+
+#productlist:hover{
+ box-shadow: 0 .5rem 1rem rgba(0,0,0,.15);
+     cursor: pointer;
+}
