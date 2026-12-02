@@ -60,9 +60,8 @@ var products=[
     }
   }
 ]
-
 var header=document.getElementById("header").innerHTML="<h1>Product List</h1>"
-productlist="";
+let productlist="";
 for(let product of products){
 
     let stars="";
